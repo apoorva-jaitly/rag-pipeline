@@ -1,0 +1,11 @@
+# Core (offline mode works with just this)
+numpy>=1.24
+
+# Optional providers: uncomment what you need
+# openai>=1.0                  # RAG_EMBEDDER=openai or RAG_LLM=openai
+# anthropic>=0.30              # RAG_LLM=anthropic
+# sentence-transformers>=2.7   # RAG_EMBEDDER=sentence-transformers
+# elasticsearch>=8.0           # RAG_VECTORSTORE=elasticsearch
+
+# Dev
+pytest>=8.0
